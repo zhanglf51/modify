@@ -1,0 +1,1196 @@
+m255
+K4
+z2
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/adm/Desktop/yolodebug/Neural-Network-Accelerator-main_modify/sim
+T_opt
+!s11d make_order_sv_unit C:/Users/adm/Desktop/yolodebug/Neural-Network-Accelerator-main_modify/sim/work 1 axi_lite_if 1 C:/Users/adm/Desktop/yolodebug/Neural-Network-Accelerator-main_modify/sim/work 
+!s110 1772170092
+Vbm55Na>dmVV5H3JOh[o=[1
+Z1 04 15 4 work conv_control_tb fast 0
+=1-7c10c987886d-69a12b6b-394-704
+Z2 o-quiet -auto_acc_if_foreign -work work
+Z3 tCvgOpt 0
+n@_opt
+Z4 OL;O;2020.4;71
+R0
+T_opt1
+!s110 1772170086
+V3cQF4Pcn3;7EcURmkiC6D1
+04 16 4 work refresh_ddr_data fast 0
+=1-7c10c987886d-69a12b62-19a-3a50
+R2
+R3
+n@_opt1
+R4
+R0
+T_opt2
+!s11d make_order_sv_unit C:/Users/adm/Desktop/Neural-Network-Accelerator-main_modify/sim/work 1 axi_lite_if 1 C:/Users/adm/Desktop/Neural-Network-Accelerator-main_modify/sim/work 
+!s110 1770361564
+VRdWMV:>hm2b`ke:IOkhmY1
+R1
+=1-502b73cb6489-698592db-30e-18d8
+R2
+R3
+n@_opt2
+R4
+R0
+vaccelerator_control
+Z5 !s110 1772616805
+!i10b 1
+!s100 HEZOQU;@ShEe6`PZ5f@N12
+Z6 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IIZSURg1Z91R1]J;eXz:Kd3
+R0
+w1769569596
+8../source/accelerator_control.v
+F../source/accelerator_control.v
+!i122 644
+L0 13 934
+Z7 VDg1SIo80bB@j0V0VzS_@n1
+Z8 OL;L;2020.4;71
+r1
+!s85 0
+31
+Z9 !s108 1772616805.000000
+Z10 !s107 ../parameters.v|../source/video_stream_out.v|../source/accelerator_control.v|
+Z11 !s90 ../source/accelerator_control.v|../source/video_stream_out.v|
+!i113 0
+Z12 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R3
+vactivate_function
+Z13 !s110 1772616804
+!i10b 1
+!s100 I[VkPjJA27e?nj=kjzB0`3
+R6
+ILF[W`CA<iNkL7If`c597Q1
+R0
+Z14 w1752740419
+8../source/conv_component/activate_function.v
+F../source/conv_component/activate_function.v
+!i122 640
+L0 10 114
+R7
+R8
+r1
+!s85 0
+31
+Z15 !s108 1772616804.000000
+Z16 !s107 ..\source\conv_component\..\..\parameters.v|../source/conv_component/return_data_arbitra.v|../source/conv_component/return_buffer.v|../source/conv_component/read_ddr_control.v|../source/conv_component/ram_base_shift_register_for_cache.v|../source/conv_component/feature_row_Cache.v|../source/conv_component/feature_buffer.v|../source/conv_component/feature_add.v|../source/conv_component/convlution_core.v|../source/conv_component/adder_trees.v|../source/conv_component/activate_function.v|../source/conv_component/Weight_buffer.v|../source/conv_component/PE_core.v|../source/conv_component/PE_array.v|../source/conv_component/Output_buffer.v|../source/conv_component/MAC_PE.v|
+Z17 !s90 ../source/conv_component/MAC_PE.v|../source/conv_component/Output_buffer.v|../source/conv_component/PE_array.v|../source/conv_component/PE_core.v|../source/conv_component/Weight_buffer.v|../source/conv_component/activate_function.v|../source/conv_component/adder_trees.v|../source/conv_component/convlution_core.v|../source/conv_component/feature_add.v|../source/conv_component/feature_buffer.v|../source/conv_component/feature_row_Cache.v|../source/conv_component/ram_base_shift_register_for_cache.v|../source/conv_component/read_ddr_control.v|../source/conv_component/return_buffer.v|../source/conv_component/return_data_arbitra.v|
+!i113 0
+R12
+R3
+vadd_tree
+R13
+!i10b 1
+!s100 a=:KbmjD:X5gn]c@Deo0N3
+R6
+IAS1o`Z<N9N6[NiJ9RG@nc0
+R0
+w1769521293
+8../source/conv_component/adder_trees.v
+F../source/conv_component/adder_trees.v
+!i122 640
+L0 10 90
+R7
+R8
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R12
+R3
+varbiter
+R5
+!i10b 1
+!s100 m;:265lH<MVm5=Z_z:SLQ0
+R6
+IgTJkTT]AoXm6gFokKGlW`1
+R0
+R14
+8./tb/arbiter.v
+F./tb/arbiter.v
+!i122 645
+L0 34 124
+R7
+R8
+r1
+!s85 0
+31
+R9
+!s107 .\tb\axi_lite_BFM.sv|.\tb\..\..\parameters.v|./tb/test_axi_tb.v|./tb/simulation_tb.v|./tb/simulation_row_cache.v|./tb/simulation_order_tb.v|./tb/simulation_mul.v|./tb/simulation_AXI_memory_virtual.v|./tb/simulation_AXI_memory.v|./tb/refresh_ddr_data.v|./tb/priority_encoder.v|./tb/make_order.sv|./tb/axi_master.v|./tb/axi_lite_BFM.sv|./tb/axi_interface.sv|./tb/axi_interconnect_warp.v|./tb/axi_interconnect.v|./tb/arbitr_simulation_tb.v|./tb/arbiter.v|
+Z18 !s90 ./tb/arbiter.v|./tb/arbitr_simulation_tb.v|./tb/axi_interconnect.v|./tb/axi_interconnect_warp.v|./tb/axi_interface.sv|./tb/axi_lite_BFM.sv|./tb/axi_master.v|./tb/make_order.sv|./tb/priority_encoder.v|./tb/refresh_ddr_data.v|./tb/simulation_AXI_memory.v|./tb/simulation_AXI_memory_virtual.v|./tb/simulation_mul.v|./tb/simulation_order_tb.v|./tb/simulation_row_cache.v|./tb/simulation_tb.v|./tb/test_axi_tb.v|
+!i113 0
+R12
+R3
+vasync_fifo
+R13
+!i10b 1
+!s100 3KkikJd@6oK]IV^3:=H981
+R6
+I48@i>I8SiY7C:Y<Cb3La62
+R0
+R14
+8../ipcore/simulation/FIFO/async_fifo.v
+F../ipcore/simulation/FIFO/async_fifo.v
+!i122 638
+L0 42 887
+R7
+R8
+r1
+!s85 0
+31
+R15
+Z19 !s107 ../ipcore/simulation/FIFO/sync_fifo.v|../ipcore/simulation/FIFO/async_fifo.v|
+Z20 !s90 ../ipcore/simulation/FIFO/async_fifo.v|../ipcore/simulation/FIFO/sync_fifo.v|
+!i113 0
+R12
+R3
+vaxi_interconnect
+R5
+!i10b 1
+!s100 gRN3LizA^CHdP>gkca_^11
+R6
+I9oBR6f[fJJTlGaH>@8J@D1
+R0
+R14
+8./tb/axi_interconnect.v
+F./tb/axi_interconnect.v
+!i122 645
+L0 34 953
+R7
+R8
+r1
+!s85 0
+31
+R9
+Z21 !s107 .\tb\axi_lite_BFM.sv|.\tb\..\..\parameters.v|./tb/test_axi_tb.v|./tb/simulation_tb.v|./tb/simulation_row_cache.v|./tb/simulation_order_tb.v|./tb/simulation_mul.v|./tb/simulation_AXI_memory_virtual.v|./tb/simulation_AXI_memory.v|./tb/refresh_ddr_data.v|./tb/priority_encoder.v|./tb/make_order.sv|./tb/axi_master.v|./tb/axi_lite_BFM.sv|./tb/axi_interface.sv|./tb/axi_interconnect_warp.v|./tb/axi_interconnect.v|./tb/arbitr_simulation_tb.v|./tb/arbiter.v|
+R18
+!i113 0
+R12
+R3
+vaxi_interconnect_wrap_2x1
+R5
+!i10b 1
+!s100 AoYi7n2]]ec_MzVkTdJIe2
+R6
+I]HW@Gni9[6hT`YBOmQDzX3
+R0
+R14
+8./tb/axi_interconnect_warp.v
+F./tb/axi_interconnect_warp.v
+!i122 645
+L0 34 303
+R7
+R8
+r1
+!s85 0
+31
+R9
+R21
+R18
+!i113 0
+R12
+R3
+Xaxi_lite_BFM_sv_unit
+Z22 !s115 axi_lite_if
+Z23 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+R5
+VNZ8fO35NS__>ac;H3<ba63
+r1
+!s85 0
+!i10b 1
+!s100 _RQ:WHABTfFoO:d;OJ]J21
+INZ8fO35NS__>ac;H3<ba63
+!i103 1
+S1
+R0
+Z24 w1770271855
+8./tb/axi_lite_BFM.sv
+F./tb/axi_lite_BFM.sv
+Z25 F.\tb\..\..\parameters.v
+!i122 645
+Z26 L0 13 0
+R8
+31
+R9
+R21
+R18
+!i113 0
+R12
+R3
+naxi_lite_@b@f@m_sv_unit
+Yaxi_lite_if
+R23
+R5
+!i10b 1
+!s100 ;]eDY^Q7>91:`I@>Y3A_l0
+R6
+IggJ_;?1;=kc8Voce241YL2
+S1
+R0
+R14
+8./tb/axi_interface.sv
+F./tb/axi_interface.sv
+!i122 645
+L0 11 0
+R7
+R8
+r1
+!s85 0
+31
+R9
+R21
+R18
+!i113 0
+R12
+R3
+vaxi_master
+R5
+!i10b 1
+!s100 Hd9`GOi5Uj3IVhH0?EQzK1
+R6
+IgglLQ;J9iI:R]>dLeIGam2
+R0
+R14
+8./tb/axi_master.v
+F./tb/axi_master.v
+!i122 645
+L0 9 128
+R7
+R8
+r1
+!s85 0
+31
+R9
+R21
+R18
+!i113 0
+R12
+R3
+vaxi_ram
+R5
+!i10b 1
+!s100 Q3BTj<eeR:7fCK6ASZWK^0
+R6
+I5jQ[jPJ^k]N7RGY88FP812
+R0
+w1770276880
+8./tb/simulation_AXI_memory.v
+F./tb/simulation_AXI_memory.v
+!i122 645
+L0 35 347
+R7
+R8
+r1
+!s85 0
+31
+R9
+R21
+R18
+!i113 0
+R12
+R3
+vaxi_ram_virtual
+R5
+!i10b 1
+!s100 nIR@8ek[VJacRPYjOI=MK0
+R6
+IQh0E`g4<lHO=<0SARi`V`0
+R0
+R14
+8./tb/simulation_AXI_memory_virtual.v
+F./tb/simulation_AXI_memory_virtual.v
+!i122 645
+L0 35 321
+R7
+R8
+r1
+!s85 0
+31
+R9
+R21
+R18
+!i113 0
+R12
+R3
+vCache_order
+R13
+!i10b 1
+!s100 ;PMnnVO4FfP9_T]SfdAeX0
+R6
+Ikm3V@3hVS4?b8ijYYmc2C0
+R0
+R14
+8../source/order/Cache_order.v
+F../source/order/Cache_order.v
+!i122 641
+L0 10 151
+R7
+R8
+r1
+!s85 0
+31
+R15
+Z27 !s107 ..\source\order\..\..\parameters.v|../source/order/set_accelerator_reg_axi.v|../source/order/get_order.v|../source/order/Cache_order.v|
+Z28 !s90 ../source/order/Cache_order.v|../source/order/get_order.v|../source/order/set_accelerator_reg_axi.v|
+!i113 0
+R12
+R3
+n@cache_order
+vcompete_accelerator_tb
+R5
+!i10b 1
+!s100 =6R=iGQ]B<iGl;F_mE=Lo3
+R6
+IdL@RnO7f@zIfP?mefJ4Wm2
+R0
+R14
+8./tb/arbitr_simulation_tb.v
+F./tb/arbitr_simulation_tb.v
+!i122 645
+L0 10 514
+R7
+R8
+r1
+!s85 0
+31
+R9
+R21
+R18
+!i113 0
+R12
+R3
+vconv_control_tb
+R5
+!i10b 1
+!s100 UhW;=>UEfB@ZNDDO;=KPi1
+R6
+I^53k;A8AJhl=4H=@@0LHG1
+R0
+w1769590578
+8./tb/simulation_tb.v
+F./tb/simulation_tb.v
+!i122 645
+L0 10 471
+R7
+R8
+r1
+!s85 0
+31
+R9
+R21
+R18
+!i113 0
+R12
+R3
+vconvolution_core
+R13
+!i10b 1
+!s100 OHSL[ocgW[M0OYSa6d5H@2
+R6
+IU;:Tk[=@[@i<VmgMW;oVJ1
+R0
+R14
+8../source/conv_component/convlution_core.v
+F../source/conv_component/convlution_core.v
+!i122 640
+L0 13 59
+R7
+R8
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R12
+R3
+vDPRAM
+R13
+!i10b 1
+!s100 _eNN`_Y<6N0UB4H_I>3OJ3
+R6
+I5L<jFZUET@_n677_kXZ5H0
+R0
+R14
+8../ipcore/simulation/SRAM/DPRAM.v
+F../ipcore/simulation/SRAM/DPRAM.v
+!i122 639
+L0 40 62
+R7
+R8
+r1
+!s85 0
+31
+R15
+Z29 !s107 ../ipcore/simulation/SRAM/simulation_ram.v|../ipcore/simulation/SRAM/SPRAM.v|../ipcore/simulation/SRAM/SDPRAM.v|../ipcore/simulation/SRAM/DPRAM.v|
+Z30 !s90 ../ipcore/simulation/SRAM/DPRAM.v|../ipcore/simulation/SRAM/SDPRAM.v|../ipcore/simulation/SRAM/SPRAM.v|../ipcore/simulation/SRAM/simulation_ram.v|
+!i113 0
+R12
+R3
+n@d@p@r@a@m
+vfeature_add
+R13
+!i10b 1
+!s100 I<Yk^L[63PNeZe;GczDNk0
+R6
+I[CmbATRk6H8@HzDhd5e;50
+R0
+R14
+8../source/conv_component/feature_add.v
+F../source/conv_component/feature_add.v
+!i122 640
+L0 11 49
+R7
+R8
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R12
+R3
+vfeature_buffer
+R13
+!i10b 1
+!s100 6dJlVHz]oCzmITJ8eiEi>3
+R6
+InedCKO;dG0B9zCRcUC`k^0
+R0
+w1769604238
+8../source/conv_component/feature_buffer.v
+F../source/conv_component/feature_buffer.v
+!i122 640
+L0 10 404
+R7
+R8
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R12
+R3
+vfeature_row_Cache
+R13
+!i10b 1
+!s100 23j]0O2c_TmJ_FG4?g>f`2
+R6
+IGAdLXb1dLJ4]S[>^`iDIP1
+R0
+w1769488465
+8../source/conv_component/feature_row_Cache.v
+F../source/conv_component/feature_row_Cache.v
+!i122 640
+L0 10 97
+R7
+R8
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R12
+R3
+nfeature_row_@cache
+vget_order
+R13
+!i10b 1
+!s100 BPcfOFIRMW00CiVZO^TQ22
+R6
+I2<zTTN3D_4VGGX4nk`0a53
+R0
+R14
+8../source/order/get_order.v
+F../source/order/get_order.v
+!i122 641
+L0 4 302
+R7
+R8
+r1
+!s85 0
+31
+R15
+R27
+R28
+!i113 0
+R12
+R3
+vMAC_PE
+R13
+!i10b 1
+!s100 ?X;i4a8dYCBI>C0OETQ;k3
+R6
+IIKnNaM@B9zFzWWe2YM9@U1
+R0
+R14
+8../source/conv_component/MAC_PE.v
+F../source/conv_component/MAC_PE.v
+!i122 640
+L0 12 65
+R7
+R8
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R12
+R3
+n@m@a@c_@p@e
+vmake_order
+R23
+DXx4 work 18 make_order_sv_unit 0 22 AIZZCkkE67iBDLK6WmiLS1
+R5
+R7
+r1
+!s85 0
+!i10b 1
+!s100 LOB>IAm56Tg5hZ][;mhFS2
+I<Wd3PzZPe<l5;EZ[h[HN]2
+!s105 make_order_sv_unit
+S1
+R0
+R14
+Z31 8./tb/make_order.sv
+Z32 F./tb/make_order.sv
+!i122 645
+L0 11 96
+R8
+31
+R9
+R21
+R18
+!i113 0
+R12
+R3
+Xmake_order_sv_unit
+R22
+R23
+R5
+VAIZZCkkE67iBDLK6WmiLS1
+r1
+!s85 0
+!i10b 1
+!s100 T^<]VAoN2G<G[h5kB=T=K3
+IAIZZCkkE67iBDLK6WmiLS1
+!i103 1
+S1
+R0
+R24
+R31
+R32
+R25
+F.\tb\axi_lite_BFM.sv
+!i122 645
+R26
+R8
+31
+R9
+R21
+R18
+!i113 0
+R12
+R3
+vorder_tb
+R5
+!i10b 1
+!s100 ^Jb6Y84KW07@9]7YU@fef1
+R6
+IoWCY188D4V6Z4afRl1OkE1
+R0
+R14
+8./tb/simulation_order_tb.v
+F./tb/simulation_order_tb.v
+!i122 645
+Z33 L0 10 106
+R7
+R8
+r1
+!s85 0
+31
+R9
+R21
+R18
+!i113 0
+R12
+R3
+vOutput_buffer
+R13
+!i10b 1
+!s100 nU:B0cGb9OS2i=ZX1il^E0
+R6
+Ind[lW5Q>4_RRbe=HLX8852
+R0
+R14
+8../source/conv_component/Output_buffer.v
+F../source/conv_component/Output_buffer.v
+!i122 640
+L0 10 134
+R7
+R8
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R12
+R3
+n@output_buffer
+vPE_array
+R13
+!i10b 1
+!s100 [KZm:zFljk0Jc?m@AQ9mZ1
+R6
+I4>`NY?UoMm5e@AKG0Oa>z1
+R0
+R14
+8../source/conv_component/PE_array.v
+F../source/conv_component/PE_array.v
+!i122 640
+L0 14 79
+R7
+R8
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R12
+R3
+n@p@e_array
+vPE_core
+R13
+!i10b 1
+!s100 PRFg_6dY4zlCI0kz<82lX1
+R6
+ICfOimDmo=]OP8Can2k`]^0
+R0
+R14
+8../source/conv_component/PE_core.v
+F../source/conv_component/PE_core.v
+!i122 640
+L0 12 136
+R7
+R8
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R12
+R3
+n@p@e_core
+vpool_array
+R13
+!i10b 1
+!s100 CfGJdeTOJ?:DPczAN7Dj13
+R6
+IPBgRAA`zo@cH3ONAZ8]?I0
+R0
+R14
+8../source/pool_component/pool_array.v
+F../source/pool_component/pool_array.v
+!i122 642
+L0 10 45
+R7
+R8
+r1
+!s85 0
+31
+R15
+Z34 !s107 ..\source\pool_component\..\..\parameters.v|../source/pool_component/pool_core.v|../source/pool_component/pool_array.v|../source/pool_component/pool_PE.v|
+Z35 !s90 ../source/pool_component/pool_PE.v|../source/pool_component/pool_array.v|../source/pool_component/pool_core.v|
+!i113 0
+R12
+R3
+vpool_core
+R13
+!i10b 1
+!s100 @X0RS>0TzD6<a]2z?0@hL2
+R6
+I_ngQOIM@;2njJjZS5eh;U3
+R0
+R14
+8../source/pool_component/pool_core.v
+F../source/pool_component/pool_core.v
+!i122 642
+L0 10 80
+R7
+R8
+r1
+!s85 0
+31
+R15
+R34
+R35
+!i113 0
+R12
+R3
+vpool_PE
+R13
+!i10b 1
+!s100 MWW5C0L]m<;zW:IBS4A:81
+R6
+IAQn7=N31Xd1jf;Anm;_jg3
+R0
+R14
+8../source/pool_component/pool_PE.v
+F../source/pool_component/pool_PE.v
+!i122 642
+L0 10 26
+R7
+R8
+r1
+!s85 0
+31
+R15
+R34
+R35
+!i113 0
+R12
+R3
+npool_@p@e
+vpriority_encoder
+R5
+!i10b 1
+!s100 :WLK2nhg:ZJ>EMho`XJ[H2
+R6
+I1JaXaoFi?`<AJakClg8?92
+R0
+R14
+8./tb/priority_encoder.v
+F./tb/priority_encoder.v
+!i122 645
+L0 34 57
+R7
+R8
+r1
+!s85 0
+31
+R9
+R21
+R18
+!i113 0
+R12
+R3
+vram_base_shift_register_for_cache
+R13
+!i10b 1
+!s100 Bl^>l9X39`UlGHNV4VB?m0
+R6
+I<gnd2f;Y1R8_3Y;[>WE=e1
+R0
+w1769487713
+8../source/conv_component/ram_base_shift_register_for_cache.v
+F../source/conv_component/ram_base_shift_register_for_cache.v
+!i122 640
+L0 14 94
+R7
+R8
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R12
+R3
+vram_based_upsample_fifo
+R5
+!i10b 1
+!s100 Jg=f^[^ND[dnY1USUfZ>R3
+R6
+I:5RfPNIIA`K@ELB2<DJ;o0
+R0
+R14
+8../source/upsample_component/upsample_fifo.v
+F../source/upsample_component/upsample_fifo.v
+!i122 643
+L0 10 206
+R7
+R8
+r1
+!s85 0
+31
+R9
+Z36 !s107 ..\source\upsample_component\..\..\parameters.v|../source/upsample_component/upsample_fifo.v|../source/upsample_component/upsample.v|
+Z37 !s90 ../source/upsample_component/upsample.v|../source/upsample_component/upsample_fifo.v|
+!i113 0
+R12
+R3
+vread_ddr_control
+R13
+!i10b 1
+!s100 Ub7e5GfBcM2:C<i71onC^3
+R6
+ICmnE=ZLPY6D;8Sj]6B>f;0
+R0
+R14
+8../source/conv_component/read_ddr_control.v
+F../source/conv_component/read_ddr_control.v
+!i122 640
+L0 12 281
+R7
+R8
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R12
+R3
+vrefresh_ddr_data
+R5
+!i10b 1
+!s100 ;:AN9gk_3jQhSNYZa[C3@0
+R6
+IVMJJK?=ROMLWeKhEZ=Dc]3
+R0
+w1770274364
+8./tb/refresh_ddr_data.v
+F./tb/refresh_ddr_data.v
+!i122 645
+L0 2 68
+R7
+R8
+r1
+!s85 0
+31
+R9
+R21
+R18
+!i113 0
+R12
+R3
+vreturn_buffer
+R13
+!i10b 1
+!s100 1kek[9L_czSM7[6>=Rk5<3
+R6
+INIK3ImGI54PI1h1ZLIT8H3
+R0
+R14
+8../source/conv_component/return_buffer.v
+F../source/conv_component/return_buffer.v
+!i122 640
+L0 11 245
+R7
+R8
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R12
+R3
+vreturn_data_arbitra
+R13
+!i10b 1
+!s100 0X_WGC9AMzF__dB1M:WOW0
+R6
+I31^dB6LKh8WY69X:G_a=P1
+R0
+R14
+8../source/conv_component/return_data_arbitra.v
+F../source/conv_component/return_data_arbitra.v
+!i122 640
+Z38 L0 10 53
+R7
+R8
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R12
+R3
+vSDPRAM
+R13
+!i10b 1
+!s100 bQXdZJ6UZ9TXh4`8oQ4FZ0
+R6
+I052:^zY>Pgb7n[zOddbTg0
+R0
+R14
+8../ipcore/simulation/SRAM/SDPRAM.v
+F../ipcore/simulation/SRAM/SDPRAM.v
+!i122 639
+L0 39 82
+R7
+R8
+r1
+!s85 0
+31
+R15
+R29
+R30
+!i113 0
+R12
+R3
+n@s@d@p@r@a@m
+vset_accelerator_reg_axi
+R13
+!i10b 1
+!s100 ;@l?cJdnUiS^bNj4DSTH:1
+R6
+IB=^jFHbImZZOCHQndBDM>0
+R0
+R14
+8../source/order/set_accelerator_reg_axi.v
+F../source/order/set_accelerator_reg_axi.v
+!i122 641
+L0 4 1112
+R7
+R8
+r1
+!s85 0
+31
+R15
+R27
+R28
+!i113 0
+R12
+R3
+vsim_mul_tb
+R5
+!i10b 1
+!s100 ;EH22INGXP<C:Rc;Dn`aU2
+R6
+IobWE2?>>H^7GG7X2?];P00
+R0
+R14
+8./tb/simulation_mul.v
+F./tb/simulation_mul.v
+!i122 645
+R38
+R7
+R8
+r1
+!s85 0
+31
+R9
+R21
+R18
+!i113 0
+R12
+R3
+vsimulation_ram
+R13
+!i10b 1
+!s100 AO[FnWkh_]9=oJYC7j?o32
+R6
+IAkY<ZPFl:cO25HK2URMbC1
+R0
+R14
+8../ipcore/simulation/SRAM/simulation_ram.v
+F../ipcore/simulation/SRAM/simulation_ram.v
+!i122 639
+L0 8 167
+R7
+R8
+r1
+!s85 0
+31
+R15
+R29
+R30
+!i113 0
+R12
+R3
+vsimulation_row_cache
+R5
+!i10b 1
+!s100 =0hWgjfQZogKcL5MfUeRo3
+R6
+ICOQ8b8W7fV_MP4`Tjf^fQ2
+R0
+R14
+8./tb/simulation_row_cache.v
+F./tb/simulation_row_cache.v
+!i122 645
+L0 10 56
+R7
+R8
+r1
+!s85 0
+31
+R9
+R21
+R18
+!i113 0
+R12
+R3
+vSPRAM
+R13
+!i10b 1
+!s100 Y[cBka1O3kaT^IIIV`>`k2
+R6
+I_X?R=^g38<:ciM<Uj7HNi1
+R0
+R14
+8../ipcore/simulation/SRAM/SPRAM.v
+F../ipcore/simulation/SRAM/SPRAM.v
+!i122 639
+L0 36 75
+R7
+R8
+r1
+!s85 0
+31
+R15
+R29
+R30
+!i113 0
+R12
+R3
+n@s@p@r@a@m
+vsync_fifo
+R13
+!i10b 1
+!s100 HVJXMCM`YoJYKl6N=TkP;3
+R6
+If`cmUg[BEic>@cS=d1C2W2
+R0
+R14
+8../ipcore/simulation/FIFO/sync_fifo.v
+F../ipcore/simulation/FIFO/sync_fifo.v
+!i122 638
+L0 50 774
+R7
+R8
+r1
+!s85 0
+31
+R15
+R19
+R20
+!i113 0
+R12
+R3
+vtest_axi_tb
+R5
+!i10b 1
+!s100 nKgaRgELK2dJSjn_3c7_F1
+R6
+I]j`A_@mGSIG<M:Il7Bd:V2
+R0
+R14
+8./tb/test_axi_tb.v
+F./tb/test_axi_tb.v
+!i122 645
+L0 9 400
+R7
+R8
+r1
+!s85 0
+31
+R9
+R21
+R18
+!i113 0
+R12
+R3
+vupsample
+R5
+!i10b 1
+!s100 WfjiEnHjNkXzg@Glml2TK1
+R6
+IX@<HNEP;VPNKlNiZb?0i23
+R0
+R14
+8../source/upsample_component/upsample.v
+F../source/upsample_component/upsample.v
+!i122 643
+R33
+R7
+R8
+r1
+!s85 0
+31
+R9
+R36
+R37
+!i113 0
+R12
+R3
+vvideo_stream_out
+R5
+!i10b 1
+!s100 Pc^1<HB5f9YW8:AjNgU_W3
+R6
+IF<V`WG<O[HJ=N<EIWC^hF2
+R0
+w1769839747
+8../source/video_stream_out.v
+F../source/video_stream_out.v
+!i122 644
+L0 11 193
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R3
+vWeight_buffer
+R13
+!i10b 1
+!s100 5P4<bE7ELTR^IHkzdBHJz0
+R6
+Ib3LV7]BX_iJgz6R>?f[ED1
+R0
+w1769521538
+8../source/conv_component/Weight_buffer.v
+F../source/conv_component/Weight_buffer.v
+!i122 640
+L0 11 223
+R7
+R8
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R12
+R3
+n@weight_buffer

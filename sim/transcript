@@ -1,0 +1,217 @@
+# do sim.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# Model Technology ModelSim SE-64 vmap 2020.4 Lib Mapping Utility 2020.10 Oct 13 2020
+# vmap work ./work 
+# Modifying modelsim.ini
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 17:33:24 on Mar 04,2026
+# vlog ../ipcore/simulation/FIFO/async_fifo.v ../ipcore/simulation/FIFO/sync_fifo.v 
+# -- Compiling module async_fifo
+# -- Compiling module sync_fifo
+# 
+# Top level modules:
+# 	async_fifo
+# 	sync_fifo
+# End time: 17:33:24 on Mar 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 17:33:24 on Mar 04,2026
+# vlog ../ipcore/simulation/SRAM/DPRAM.v ../ipcore/simulation/SRAM/SDPRAM.v ../ipcore/simulation/SRAM/SPRAM.v ../ipcore/simulation/SRAM/simulation_ram.v 
+# -- Compiling module DPRAM
+# -- Compiling module SDPRAM
+# ** Warning: ../ipcore/simulation/SRAM/SDPRAM.v(104): (vlog-2226) The inline genvar declaration for 'i' is only legal in SystemVerilog.
+# Use -error for strict enforcement.
+# -- Compiling module SPRAM
+# ** Warning: ../ipcore/simulation/SRAM/SPRAM.v(94): (vlog-2226) The inline genvar declaration for 'i' is only legal in SystemVerilog.
+# Use -error for strict enforcement.
+# -- Compiling module simulation_ram
+# ** Warning: ../ipcore/simulation/SRAM/simulation_ram.v(61): (vlog-2226) The inline genvar declaration for 'i' is only legal in SystemVerilog.
+# Use -error for strict enforcement.
+# ** Warning: ../ipcore/simulation/SRAM/simulation_ram.v(68): (vlog-2226) The inline genvar declaration for 'i' is only legal in SystemVerilog.
+# Use -error for strict enforcement.
+# ** Warning: ../ipcore/simulation/SRAM/simulation_ram.v(104): (vlog-2226) The inline genvar declaration for 'i' is only legal in SystemVerilog.
+# Use -error for strict enforcement.
+# ** Warning: ../ipcore/simulation/SRAM/simulation_ram.v(117): (vlog-2226) The inline genvar declaration for 'i' is only legal in SystemVerilog.
+# Use -error for strict enforcement.
+# ** Warning: ../ipcore/simulation/SRAM/simulation_ram.v(133): (vlog-2226) The inline genvar declaration for 'i' is only legal in SystemVerilog.
+# Use -error for strict enforcement.
+# ** Warning: ../ipcore/simulation/SRAM/simulation_ram.v(158): (vlog-2226) The inline genvar declaration for 'i' is only legal in SystemVerilog.
+# Use -error for strict enforcement.
+# 
+# Top level modules:
+# 	DPRAM
+# 	SDPRAM
+# 	SPRAM
+# 	simulation_ram
+# End time: 17:33:24 on Mar 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 8
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 17:33:24 on Mar 04,2026
+# vlog ../parameters.v 
+# End time: 17:33:24 on Mar 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 17:33:24 on Mar 04,2026
+# vlog ../source/conv_component/MAC_PE.v ../source/conv_component/Output_buffer.v ../source/conv_component/PE_array.v ../source/conv_component/PE_core.v ../source/conv_component/Weight_buffer.v ../source/conv_component/activate_function.v ../source/conv_component/adder_trees.v ../source/conv_component/convlution_core.v ../source/conv_component/feature_add.v ../source/conv_component/feature_buffer.v ../source/conv_component/feature_row_Cache.v ../source/conv_component/ram_base_shift_register_for_cache.v ../source/conv_component/read_ddr_control.v ../source/conv_component/return_buffer.v ../source/conv_component/return_data_arbitra.v 
+# -- Compiling module MAC_PE
+# -- Compiling module Output_buffer
+# -- Compiling module PE_array
+# -- Compiling module PE_core
+# -- Compiling module Weight_buffer
+# -- Compiling module activate_function
+# -- Compiling module add_tree
+# -- Compiling module convolution_core
+# -- Compiling module feature_add
+# -- Compiling module feature_buffer
+# -- Compiling module feature_row_Cache
+# -- Compiling module ram_base_shift_register_for_cache
+# -- Compiling module read_ddr_control
+# -- Compiling module return_buffer
+# -- Compiling module return_data_arbitra
+# 
+# Top level modules:
+# 	Output_buffer
+# 	Weight_buffer
+# 	activate_function
+# 	convolution_core
+# 	feature_add
+# 	feature_buffer
+# 	feature_row_Cache
+# 	read_ddr_control
+# 	return_buffer
+# 	return_data_arbitra
+# End time: 17:33:24 on Mar 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 17:33:24 on Mar 04,2026
+# vlog ../source/order/Cache_order.v ../source/order/get_order.v ../source/order/set_accelerator_reg_axi.v 
+# -- Compiling module Cache_order
+# -- Compiling module get_order
+# -- Compiling module set_accelerator_reg_axi
+# 
+# Top level modules:
+# 	get_order
+# End time: 17:33:24 on Mar 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 17:33:24 on Mar 04,2026
+# vlog ../source/pool_component/pool_PE.v ../source/pool_component/pool_array.v ../source/pool_component/pool_core.v 
+# -- Compiling module pool_PE
+# -- Compiling module pool_array
+# -- Compiling module pool_core
+# 
+# Top level modules:
+# 	pool_array
+# End time: 17:33:24 on Mar 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 17:33:25 on Mar 04,2026
+# vlog ../source/upsample_component/upsample.v ../source/upsample_component/upsample_fifo.v 
+# -- Compiling module upsample
+# -- Compiling module ram_based_upsample_fifo
+# 
+# Top level modules:
+# 	upsample
+# End time: 17:33:25 on Mar 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 17:33:25 on Mar 04,2026
+# vlog ../source/accelerator_control.v ../source/video_stream_out.v 
+# -- Compiling module accelerator_control
+# -- Compiling module video_stream_out
+# 
+# Top level modules:
+# 	accelerator_control
+# End time: 17:33:25 on Mar 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 17:33:25 on Mar 04,2026
+# vlog ./tb/arbiter.v ./tb/arbitr_simulation_tb.v ./tb/axi_interconnect.v ./tb/axi_interconnect_warp.v ./tb/axi_interface.sv ./tb/axi_lite_BFM.sv ./tb/axi_master.v ./tb/make_order.sv ./tb/priority_encoder.v ./tb/refresh_ddr_data.v ./tb/simulation_AXI_memory.v ./tb/simulation_AXI_memory_virtual.v ./tb/simulation_mul.v ./tb/simulation_order_tb.v ./tb/simulation_row_cache.v ./tb/simulation_tb.v ./tb/test_axi_tb.v 
+# -- Compiling module arbiter
+# -- Compiling module compete_accelerator_tb
+# -- Compiling module axi_interconnect
+# -- Compiling module axi_interconnect_wrap_2x1
+# -- Compiling interface axi_lite_if
+# -- Compiling package axi_lite_BFM_sv_unit
+# -- Compiling module axi_master
+# -- Compiling package make_order_sv_unit
+# -- Compiling module make_order
+# -- Compiling module priority_encoder
+# -- Compiling module refresh_ddr_data
+# -- Compiling module axi_ram
+# -- Compiling module axi_ram_virtual
+# -- Compiling module sim_mul_tb
+# -- Compiling module order_tb
+# -- Compiling module simulation_row_cache
+# -- Compiling module conv_control_tb
+# -- Compiling module test_axi_tb
+# 
+# Top level modules:
+# 	compete_accelerator_tb
+# 	refresh_ddr_data
+# 	sim_mul_tb
+# 	order_tb
+# 	simulation_row_cache
+# 	conv_control_tb
+# 	test_axi_tb
+# End time: 17:33:25 on Mar 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -do "run -all; quit" work.conv_control_tb 
+# Start time: 17:33:25 on Mar 04,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# //  ModelSim SE-64 2020.4 Oct 13 2020
+# //
+# //  Copyright 1991-2020 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading work.conv_control_tb(fast)
+# Loading work.PE_array(fast)
+# Loading sv_std.std
+# Loading work.make_order_sv_unit(fast)
+# Loading work.make_order(fast)
+# Loading work.axi_lite_if(fast)
+# run -all
+# Sent: Address = 0x00000054, Data = 0x00000000
+# Sent: Address = 0x0000003c, Data = 0x00000920
+# Sent: Address = 0x00000000, Data = 0x00000001
+# Sent: Address = 0x00000004, Data = 0x00000000
+# Sent: Address = 0x00000008, Data = 0x00000001
+# Sent: Address = 0x0000000c, Data = 0x00000001
+# Sent: Address = 0x00000010, Data = 0x00000000
+# Sent: Address = 0x00000014, Data = 0x000004b0
+# Sent: Address = 0x00000018, Data = 0x000001e0
+# Sent: Address = 0x0000001c, Data = 0x00000280
+# Sent: Address = 0x00000020, Data = 0x00000007
+# Sent: Address = 0x00000024, Data = 0x00000007
+# Sent: Address = 0x00000028, Data = 0x00000007
+# Sent: Address = 0x0000002c, Data = 0x00000020
+# Sent: Address = 0x00000030, Data = 0x03800000
+# Sent: Address = 0x00000034, Data = 0x000004b0
+# Sent: Address = 0x00000038, Data = 0x00000001
+# Sent: Address = 0x00000040, Data = 0x00000000
+# Sent: Address = 0x00000044, Data = 0x00000000
+# Sent: Address = 0x00000068, Data = 0x00000000
+# Sent: Address = 0x00000070, Data = 0x00000000
+# Sent: Address = 0x00000048, Data = 0x00000000
+# Sent: Address = 0x00000000, Data = 0x00000005
+# Sent: Address = 0x00000048, Data = 0x00000000
+# Sent: Address = 0x00000050, Data = 0x00000000
+# All instructions have been sent.
+# the   0 layer simulation is finish
+# Using time:                    x us
+# ** Note: $stop    : ./tb/simulation_tb.v(277)
+#    Time: 3097605 ns  Iteration: 1  Instance: /conv_control_tb
+# Break at ./tb/simulation_tb.v line 277
+# Stopped at ./tb/simulation_tb.v line 277
+#  quit
+# End time: 17:33:47 on Mar 04,2026, Elapsed time: 0:00:22
+# Errors: 0, Warnings: 0
